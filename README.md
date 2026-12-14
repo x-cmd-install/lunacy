@@ -14,13 +14,13 @@ x install lunacy
 
 ## Code insight
 
-Total: **88,505** lines of code across **100** files in the top 5 languages.
+Total: **88,480** lines of code across **96** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Svg | 71,291 | 0 | 0 | 10 |
+| Svg | 71,276 | 0 | 0 | 6 |
 | JavaScript | 7,796 | 1,869 | 2,008 | 12 |
-| Json | 5,465 | 0 | 0 | 29 |
+| Json | 5,455 | 0 | 0 | 29 |
 | Sass | 3,189 | 608 | 592 | 39 |
 | Html | 455 | 1 | 5 | 10 |
 
@@ -30,37 +30,24 @@ Total: **88,505** lines of code across **100** files in the top 5 languages.
 - **Homepage**: <https://lunacy.docs.icons8.com>
 - **License**: NOASSERTION
 
-## Release
-
-- **Latest**: `v3.9.1` (2018-08-21)
-- **Last commit**: 2026-12-12
-- **Assets in release**: 2
-
 ## Popularity
 
-- **Stars**: 336 · **Forks**: 54 · **Open issues**: 55 · **Contributors**: 31
+- **Stars**: 337 · **Forks**: 54 · **Open issues**: 56 · **Contributors**: 32
 
 ## Totals (cumulative)
 
-- **Releases**: 4 · **Merged PRs**: 26 · **Open PRs**: 5 · **Closed issues**: 55 · **Open issues**: 0 · **Commits**: 2318
+- **Releases**: 0 · **Merged PRs**: 29 · **Open PRs**: 0 · **Closed issues**: 55 · **Open issues**: 1 · **Commits**: 2333
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-14 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-14 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-16 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-18 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-23 | 0 | 0 | 0 | 0 | 0 | 0 |
-
-## Release assets
-
-| Asset | Size | Target |
-|-------|-----:|--------|
-| [LunacyPortable_3.9.1.zip](https://github.com/icons8/lunacy/releases/download/v3.9.1/LunacyPortable_3.9.1.zip) | 29.6 MiB | `other` |
-| [LunacySetup_3.9.1.exe](https://github.com/icons8/lunacy/releases/download/v3.9.1/LunacySetup_3.9.1.exe) | 14.5 MiB | `other` |
+| 30d | 2026-11-14 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-15 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-15 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-17 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-19 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-24 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Improve this data
 
@@ -71,4 +58,4 @@ Install metadata for lunacy lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:30:50Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T14:20:14Z._
