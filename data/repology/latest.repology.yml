@@ -1,29 +1,53 @@
-- repo: chocolatey
-  binname: lunacy
-  visiblename: Lunacy
-  version: 14.1.0
-  origversion: null
-  status: newest
-  summary: Native Windows app that works offline and supports .sketch files
-- repo: homebrew_casks
+- repo: nix_stable_26_11
   srcname: lunacy
-  visiblename: Lunacy
+  visiblename: lunacy
   version: "14.1"
   origversion: null
-  status: newest
-  summary: Graphic design software
+  status: outdated
+  summary: Free design software that keeps your flow with AI tools and built-in graphics
+  maintainers:
+    - contact@eliandoran.me
+    - valentinobocchetti59@gmail.com
+  licenses:
+    - Unfree
+- repo: nix_unstable
+  srcname: lunacy
+  visiblename: lunacy
+  version: "14.1"
+  origversion: null
+  status: outdated
+  summary: Free design software that keeps your flow with AI tools and built-in graphics
+  maintainers:
+    - contact@eliandoran.me
+    - valentinobocchetti59@gmail.com
+  licenses:
+    - Unfree
 - repo: aur
   srcname: lunacy-bin
   binname: lunacy-bin
   visiblename: lunacy-bin
-  version: "14.1"
-  origversion: 14.1-1
+  version: "16.0"
+  origversion: 16.0-1
   status: newest
   summary: Free design software that keeps your flow with AI tools and built-in graphics
   maintainers:
     - smowtenshi@aur
   licenses:
     - 'custom: commercial'
+- repo: chocolatey
+  binname: lunacy
+  visiblename: Lunacy
+  version: 15.0.0
+  origversion: null
+  status: outdated
+  summary: Native Windows app that works offline and supports .sketch files
+- repo: homebrew_casks
+  srcname: lunacy
+  visiblename: Lunacy
+  version: "16.0"
+  origversion: null
+  status: newest
+  summary: Graphic design software
 - repo: nix_stable_24_05
   srcname: lunacy
   visiblename: lunacy
@@ -83,25 +107,13 @@
     - valentinobocchetti59@gmail.com
   licenses:
     - Unfree
-- repo: nix_unstable
-  srcname: lunacy
-  visiblename: lunacy
-  version: "14.1"
-  origversion: null
-  status: newest
-  summary: Free design software that keeps your flow with AI tools and built-in graphics
-  maintainers:
-    - contact@eliandoran.me
-    - valentinobocchetti59@gmail.com
-  licenses:
-    - Unfree
 - repo: pacstall
   srcname: lunacy-deb
   binname: lunacy-deb
   visiblename: lunacy-deb
   version: "14.1"
   origversion: 14.1-1
-  status: newest
+  status: outdated
   summary: Free design software that keeps your flow with AI tools and built-in graphics
   maintainers:
     - anifyuliansyah@gmail.com
@@ -110,7 +122,7 @@
   subrepo: extras
   binname: lunacy
   visiblename: lunacy
-  version: "14.1"
+  version: "16.0"
   origversion: null
   status: newest
   licenses:
