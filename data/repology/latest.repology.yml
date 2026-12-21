@@ -1,27 +1,12 @@
-- repo: nix_stable_26_11
-  srcname: lunacy
+- repo: scoop
+  subrepo: extras
+  binname: lunacy
   visiblename: lunacy
-  version: "14.1"
+  version: "16.0"
   origversion: null
-  status: outdated
-  summary: Free design software that keeps your flow with AI tools and built-in graphics
-  maintainers:
-    - contact@eliandoran.me
-    - valentinobocchetti59@gmail.com
+  status: newest
   licenses:
-    - Unfree
-- repo: nix_unstable
-  srcname: lunacy
-  visiblename: lunacy
-  version: "14.1"
-  origversion: null
-  status: outdated
-  summary: Free design software that keeps your flow with AI tools and built-in graphics
-  maintainers:
-    - contact@eliandoran.me
-    - valentinobocchetti59@gmail.com
-  licenses:
-    - Unfree
+    - Freeware
 - repo: aur
   srcname: lunacy-bin
   binname: lunacy-bin
@@ -37,9 +22,9 @@
 - repo: chocolatey
   binname: lunacy
   visiblename: Lunacy
-  version: 15.0.0
+  version: 16.0.0
   origversion: null
-  status: outdated
+  status: newest
   summary: Native Windows app that works offline and supports .sketch files
 - repo: homebrew_casks
   srcname: lunacy
@@ -107,6 +92,30 @@
     - valentinobocchetti59@gmail.com
   licenses:
     - Unfree
+- repo: nix_stable_26_11
+  srcname: lunacy
+  visiblename: lunacy
+  version: "14.1"
+  origversion: null
+  status: outdated
+  summary: Free design software that keeps your flow with AI tools and built-in graphics
+  maintainers:
+    - contact@eliandoran.me
+    - valentinobocchetti59@gmail.com
+  licenses:
+    - Unfree
+- repo: nix_unstable
+  srcname: lunacy
+  visiblename: lunacy
+  version: "14.1"
+  origversion: null
+  status: outdated
+  summary: Free design software that keeps your flow with AI tools and built-in graphics
+  maintainers:
+    - contact@eliandoran.me
+    - valentinobocchetti59@gmail.com
+  licenses:
+    - Unfree
 - repo: pacstall
   srcname: lunacy-deb
   binname: lunacy-deb
@@ -118,12 +127,3 @@
   maintainers:
     - anifyuliansyah@gmail.com
     - jimedrand@disroot.org
-- repo: scoop
-  subrepo: extras
-  binname: lunacy
-  visiblename: lunacy
-  version: "16.0"
-  origversion: null
-  status: newest
-  licenses:
-    - Freeware
