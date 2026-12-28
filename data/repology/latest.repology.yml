@@ -1,12 +1,15 @@
-- repo: scoop
-  subrepo: extras
-  binname: lunacy
+- repo: nix_stable_26_11
+  srcname: lunacy
   visiblename: lunacy
-  version: "16.0"
+  version: "14.1"
   origversion: null
-  status: newest
+  status: outdated
+  summary: Free design software that keeps your flow with AI tools and built-in graphics
+  maintainers:
+    - contact@eliandoran.me
+    - valentinobocchetti59@gmail.com
   licenses:
-    - Freeware
+    - Unfree
 - repo: aur
   srcname: lunacy-bin
   binname: lunacy-bin
@@ -92,18 +95,6 @@
     - valentinobocchetti59@gmail.com
   licenses:
     - Unfree
-- repo: nix_stable_26_11
-  srcname: lunacy
-  visiblename: lunacy
-  version: "14.1"
-  origversion: null
-  status: outdated
-  summary: Free design software that keeps your flow with AI tools and built-in graphics
-  maintainers:
-    - contact@eliandoran.me
-    - valentinobocchetti59@gmail.com
-  licenses:
-    - Unfree
 - repo: nix_unstable
   srcname: lunacy
   visiblename: lunacy
@@ -127,3 +118,24 @@
   maintainers:
     - anifyuliansyah@gmail.com
     - jimedrand@disroot.org
+- repo: scoop
+  subrepo: extras
+  binname: lunacy
+  visiblename: lunacy
+  version: "16.0"
+  origversion: null
+  status: newest
+  licenses:
+    - Freeware
+- repo: vaur
+  srcname: lunacy-bin
+  binname: lunacy-bin
+  visiblename: lunacy-bin
+  version: "16.0"
+  origversion: 16.0-1
+  status: newest
+  summary: Free design software that keeps your flow with AI tools and built-in graphics
+  maintainers:
+    - smowtenshi@aur
+  licenses:
+    - 'custom: commercial'
